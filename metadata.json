@@ -1,0 +1,6 @@
+
+{
+  "name": "Trình Dịch Truyện AI",
+  "description": "Một ứng dụng web để tự động dịch và đọc truyện từ tiếng Trung bằng AI. Dán liên kết đến một chương truyện, ứng dụng sẽ tự động dịch sang tiếng Việt, đọc truyện bằng giọng nói AI (TTS), và tự động tải chương tiếp theo.",
+  "requestFramePermissions": []
+}
